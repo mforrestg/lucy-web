@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-lucy-cream text-lucy-warmblack antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply w-full py-4 px-6 bg-lucy-warmblack text-lucy-cream font-sans font-medium text-lg rounded-xl
+           hover:bg-lucy-charcoal active:scale-[0.98] transition-all duration-150;
+  }
+  .btn-secondary {
+    @apply w-full py-3 px-6 bg-transparent text-lucy-slate font-sans text-base
+           border border-lucy-border rounded-xl hover:bg-white/50 transition-all duration-150;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-lucy-border p-5 shadow-sm;
+  }
+}
